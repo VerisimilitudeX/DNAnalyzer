@@ -234,11 +234,11 @@ Contributions are welcome at every experience level.
 <!-- IMPACT-METRICS:START -->
 | Metric | Current Value |
 |---|---|
-| GitHub Stars | 186 |
+| GitHub Stars | 187 |
 | Forks | 71 |
 | Contributors | 51 |
 | Merged pull requests | 0 |
-| Release asset downloads | 263 |
+| Release asset downloads | 268 |
 <!-- IMPACT-METRICS:END -->
 
 These numbers are refreshed by the `metrics-refresh.yml` workflow.
